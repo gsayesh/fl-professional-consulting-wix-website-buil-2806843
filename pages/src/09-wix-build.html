@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Wix build</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&amp;family=Source+Serif+4:ital,opsz,wght@1,8..60,400&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+body{font-family:"Public Sans",Arial,sans-serif;color:#3B4A60;-webkit-font-smoothing:antialiased;overflow:hidden;position:relative}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}img,svg{display:block}
+.eyebrow{display:flex;align-items:center;gap:14px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#004E92;line-height:1.3}
+.eyebrow::before{content:"";width:30px;height:2px;background:#C89B3C;flex:none}
+.brand{display:flex;align-items:center;gap:14px;color:#0B1F3A}
+.brand b{display:block;font-weight:800;letter-spacing:.15em;line-height:1}
+.brand span{display:block;font-weight:600;letter-spacing:.235em;text-transform:uppercase;color:#5B6A80;line-height:1}
+.serif{font-family:"Source Serif 4",Georgia,serif;font-style:italic;font-weight:400}
+body{width:2400px;height:1680px}
+body{background:#F3F5F7}
+.head{position:absolute;left:90px;top:70px;right:90px;display:flex;justify-content:space-between;align-items:flex-end}
+.head .eyebrow{font-size:15px}
+.head h1{font-size:54px;letter-spacing:-.028em;line-height:1.04;color:#0B1F3A;font-weight:700;margin-top:20px}
+.head p{font-size:20px;line-height:1.5;max-width:700px;text-align:right}
+.card{position:absolute;background:#fff;border-top:3px solid #C89B3C;box-shadow:0 1px 0 #DCE2E9,0 30px 50px -36px rgba(11,31,58,.3);padding:38px 40px}
+.card h2{font-size:15px;letter-spacing:.16em;text-transform:uppercase;color:#004E92;font-weight:700;margin-bottom:22px}
+.rows li{display:grid;grid-template-columns:270px 1fr;gap:24px;padding:15px 0;border-top:1px solid #DCE2E9;font-size:19px;line-height:1.4}
+.rows b{color:#0B1F3A;font-weight:700}
+.seo li{display:grid;grid-template-columns:230px 300px 1fr;gap:20px;padding:13.5px 0;border-top:1px solid #DCE2E9;font-size:18px;line-height:1.35;align-items:baseline}
+.seo b{color:#0B1F3A}.seo code{font-family:inherit;font-weight:600;color:#004E92}
+.seo .th{font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#5B6A80;border-top:0;padding-top:0}
+.pairs{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pair{height:124px;padding:18px 20px;display:flex;flex-direction:column;justify-content:space-between;border:1px solid #DCE2E9}
+.pair b{font-size:30px;letter-spacing:-.02em;font-weight:700;line-height:1}
+.pair span{font-size:15px;font-weight:600;display:flex;justify-content:space-between}
+.checks{display:grid;grid-template-columns:1fr 1fr;gap:0 30px;margin-top:22px}
+.checks li{font-size:18px;color:#0B1F3A;font-weight:600;padding:11px 0 11px 22px;border-top:1px solid #DCE2E9;position:relative}
+.checks li::before{content:"";position:absolute;left:0;top:19px;width:8px;height:8px;background:#C89B3C;transform:rotate(45deg)}
+.steps{position:absolute;left:90px;right:90px;top:1330px;height:260px;background:#0B1F3A;color:#C9D3E0;display:grid;grid-template-columns:repeat(5,1fr);padding:40px 16px}
+.steps li{padding:0 28px;border-left:1px solid rgba(255,255,255,.16)}
+.steps li:first-child{border-left:0}
+.steps i{font-style:normal;font-size:15px;letter-spacing:.16em;font-weight:700;color:#C89B3C}
+.steps h3{font-size:27px;color:#fff;letter-spacing:-.02em;margin:22px 0 10px}
+.steps p{font-size:17.5px;line-height:1.45}
+.note{position:absolute;left:90px;right:90px;top:1616px;font-size:16px;color:#5B6A80;display:flex;justify-content:space-between}
+</style>
+</head>
+<body>
+<div class="head">
+  <div><p class="eyebrow">From design to your Wix dashboard</p><h1>Built for Wix. Easy for you to edit.</h1></div>
+  <p>Every section in this design maps to a native Wix element, so the finished site is yours to update without a developer.</p>
+</div>
+<div class="card" style="left:90px;top:262px;width:1080px;height:540px"><h2>How each part is built in Wix</h2>
+  <ul class="rows"><li><b>Header and menu</b><span>Wix header, horizontal menu with a Services dropdown, pinned on scroll</span></li><li><b>Hero and photo bands</b><span>Full-width strips with an image background, text and two buttons</span></li><li><b>Service cards and lists</b><span>Repeaters: add, remove or reorder a service in one place</span></li><li><b>Capability statement</b><span>Button linked to your PDF in the Media Manager: replace the file, the link stays</span></li><li><b>Enquiry form</b><span>Wix Forms with email notification to your business inbox, tested before handover</span></li><li><b>Typography</b><span>Public Sans and Source Serif 4 (open licence) uploaded as site fonts and saved as text themes</span></li><li><b>Colours</b><span>Your five colours saved as the site colour theme, so every new element matches</span></li></ul></div>
+<div class="card" style="left:1230px;top:262px;width:1080px;height:540px"><h2>SEO settings, ready from day one</h2>
+  <ul class="seo"><li class="th"><span>Page</span><span>Friendly URL</span><span>Title tag</span></li><li><b>Home</b><code>/</code><span>Sesson Strategic Solutions | Mission-Ready Training</span></li><li><b>About Us</b><code>/about</code><span>About Us | Sesson Strategic Solutions LLC</span></li><li><b>Services</b><code>/services</code><span>Services | Sesson Strategic Solutions LLC</span></li><li><b>Military Training</b><code>/military-training</code><span>Military Training | Sesson Strategic Solutions</span></li><li><b>Section 508 Compliance</b><code>/section-508-compliance</code><span>Section 508 Compliance | Sesson Strategic Solutions</span></li><li><b>Professional Seminars</b><code>/professional-seminars</code><span>Professional Seminars | Sesson Strategic Solutions</span></li><li><b>Contact</b><code>/contact</code><span>Contact | Request a Consultation | Sesson Strategic Solutions</span></li></ul></div>
+<div class="card" style="left:90px;top:842px;width:1080px;height:448px"><h2>Section 508 and WCAG 2.1 AA: colour contrast</h2>
+  <div class="pairs"><div class="pair" style="background:#0B1F3A;color:#FFFFFF"><b>16.5:1</b><span>White on navy<em style="font-style:normal">AA pass</em></span></div><div class="pair" style="background:#C89B3C;color:#0B1F3A"><b>6.5:1</b><span>Navy on gold<em style="font-style:normal">AA pass</em></span></div><div class="pair" style="background:#FFFFFF;color:#004E92"><b>8.4:1</b><span>Blue on white<em style="font-style:normal">AA pass</em></span></div><div class="pair" style="background:#FFFFFF;color:#3B4A60"><b>9.0:1</b><span>Body text on white<em style="font-style:normal">AA pass</em></span></div><div class="pair" style="background:#0B1F3A;color:#C9D3E0"><b>10.9:1</b><span>Body text on navy<em style="font-style:normal">AA pass</em></span></div><div class="pair" style="background:#F3F5F7;color:#3B4A60"><b>8.2:1</b><span>Body text on gray<em style="font-style:normal">AA pass</em></span></div></div>
+  <p style="margin-top:20px;font-size:17px;line-height:1.45">Measured with the WCAG formula. Gold is used for buttons, rules and accents, never for text on white.</p></div>
+<div class="card" style="left:1230px;top:842px;width:1080px;height:448px"><h2>Accessible by design</h2>
+  <ul class="checks"><li>Skip link and full keyboard access</li><li>Visible focus indicator</li><li>One H1 and ordered headings</li><li>Alternative text on every image</li>
+  <li>Labelled form fields and errors</li><li>Text never set inside images</li><li>No autoplay, no flashing motion</li><li>Reduced-motion setting respected</li>
+  <li>Unique title and description per page</li><li>Tagged, accessible PDF download</li></ul></div>
+<ol class="steps"><li><i>01</i><h3>Build</h3><p>The design is rebuilt natively in Wix Editor with strips, repeaters and Wix Forms. No custom code to maintain.</p></li><li><i>02</i><h3>Connect</h3><p>The enquiry form is connected to your business email and test messages are sent and confirmed.</p></li><li><i>03</i><h3>Optimise</h3><p>Titles, descriptions, friendly URLs and image alt text are entered in the Wix SEO settings.</p></li><li><i>04</i><h3>Check</h3><p>Every page is checked on desktop, tablet and mobile, and tested with keyboard and screen reader.</p></li><li><i>05</i><h3>Transfer</h3><p>Site ownership is transferred to your Wix account, with a walkthrough for editing text and images.</p></li></ol>
+<p class="note"><span>Phone, email, leadership details, UEI and CAGE are placeholders until you supply them. The logo mark is a placeholder emblem.</span><span>Sesson Strategic Solutions LLC &middot; Website design for Wix</span></p>
+</body>
+</html>

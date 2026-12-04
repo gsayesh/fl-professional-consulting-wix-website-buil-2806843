@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Responsive</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&amp;family=Source+Serif+4:ital,opsz,wght@1,8..60,400&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+body{font-family:"Public Sans",Arial,sans-serif;color:#3B4A60;-webkit-font-smoothing:antialiased;overflow:hidden;position:relative}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0;padding:0}ul,ol{list-style:none}img,svg{display:block}
+.eyebrow{display:flex;align-items:center;gap:14px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:#004E92;line-height:1.3}
+.eyebrow::before{content:"";width:30px;height:2px;background:#C89B3C;flex:none}
+.brand{display:flex;align-items:center;gap:14px;color:#0B1F3A}
+.brand b{display:block;font-weight:800;letter-spacing:.15em;line-height:1}
+.brand span{display:block;font-weight:600;letter-spacing:.235em;text-transform:uppercase;color:#5B6A80;line-height:1}
+.serif{font-family:"Source Serif 4",Georgia,serif;font-style:italic;font-weight:400}
+body{width:2400px;height:1560px}
+body{background:#0B1F3A;color:#C9D3E0}
+.head{position:absolute;left:90px;top:74px;right:90px;display:flex;justify-content:space-between;align-items:flex-end}
+.head .eyebrow{color:#fff;font-size:15px}
+.head h1{font-size:54px;letter-spacing:-.028em;line-height:1.04;color:#fff;font-weight:700;margin-top:20px}
+.head p{font-size:20px;line-height:1.5;max-width:640px;text-align:right}
+.row{position:absolute;left:0;right:0;top:268px;display:flex;justify-content:center;align-items:flex-end;gap:64px}
+.bezel{padding:12px;background:#050E1B;box-shadow:0 0 0 1.5px #2B4468,0 50px 80px -30px rgba(0,0,0,.6)}
+.screen{overflow:hidden;background:#fff}
+.dev figcaption{margin-top:22px;font-size:14px;letter-spacing:.16em;text-transform:uppercase;font-weight:700;color:#fff;display:flex;gap:12px;align-items:center}
+.dev figcaption i{font-style:normal;color:#C89B3C}
+</style>
+</head>
+<body>
+<div class="head">
+  <div><p class="eyebrow">Fully mobile responsive</p><h1>Desktop, tablet and phone.<br>One design system.</h1></div>
+  <p>Real captures of the responsive build at 820 px and 390 px: a menu drawer, stacked sections, full-width buttons and a form sized for thumbs.</p>
+</div>
+<div class="row">
+  <figure class="dev tablet" style=""><div class="bezel" style="border-radius:42px"><div class="screen" style="width:820px;height:1180px;border-radius:30px"><img src="../../entries/shots/t-home.jpg" width="820" height="1180" alt=""></div></div><figcaption><i>Tablet</i>Home &middot; 820 px</figcaption></figure>
+  <figure class="dev phone" style=""><div class="bezel" style="border-radius:56px"><div class="screen" style="width:390px;height:844px;border-radius:44px"><img src="../../entries/shots/m-home.jpg" width="390" height="844" alt=""></div></div><figcaption><i>Phone</i>Home &middot; 390 px</figcaption></figure>
+  <figure class="dev phone" style=""><div class="bezel" style="border-radius:56px"><div class="screen" style="width:390px;height:844px;border-radius:44px"><img src="../../entries/shots/m-services.jpg" width="390" height="844" alt=""></div></div><figcaption><i>Phone</i>Services</figcaption></figure>
+  <figure class="dev phone" style=""><div class="bezel" style="border-radius:56px"><div class="screen" style="width:390px;height:844px;border-radius:44px"><img src="../../entries/shots/m-contact.jpg" width="390" height="844" alt=""></div></div><figcaption><i>Phone</i>Enquiry form</figcaption></figure>
+</div>
+</body>
+</html>
